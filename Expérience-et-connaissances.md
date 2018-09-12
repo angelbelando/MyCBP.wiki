@@ -1,3 +1,3 @@
-# Expérience
+# Expérience.
 # Connaissances
 # objectifs
