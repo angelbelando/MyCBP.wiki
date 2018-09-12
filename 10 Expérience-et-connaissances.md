@@ -1,3 +1,0 @@
-# Expérience.
-# Connaissances
-# objectifs
