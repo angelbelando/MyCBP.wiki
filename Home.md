@@ -1,1 +1,1 @@
-Welcome to the MyCBP wiki!
+L'Idée générale est de synthétiser
