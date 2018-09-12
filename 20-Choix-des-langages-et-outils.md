@@ -1,4 +1,4 @@
-# introduction
+# Introduction
 # IDE Visual Sudio Code
 # OS 
 ## Linux
