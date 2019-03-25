@@ -11,7 +11,7 @@ J'ai choisi des principaux outils suivants :
  - le SGBDR [postgresql](https://www.postgresql.org/)
  - Le framework HTML/CSS/JavaScript Bootstrap 4
 -  ainsi que d'autres "library" et "addons" python et Django
--  Le "reserve proxy" [NGINX](https://www.nginx.com/) ainsi que [CERTBOT)(https://certbot.eff.org/lets-encrypt/ubuntubionic-nginx) pour le cryptage TLS avec [let's encrypt](https://letsencrypt.org/)
+-  Le "reserve proxy" [NGINX](https://www.nginx.com/) ainsi que [CERTBOT](https://certbot.eff.org/lets-encrypt/ubuntubionic-nginx) pour le cryptage TLS avec [let's encrypt](https://letsencrypt.org/)
 -  le serveur web [GUNICORN](https://gunicorn.org/)
 -  Le gestion de tâches [SUPERVISOR](http://supervisord.org/introduction.html)
 Mais je détaillerai tous ces outils ainsi que les raisons de mes choix.
